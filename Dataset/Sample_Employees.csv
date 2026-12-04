@@ -1,0 +1,14 @@
+EmployeeID,Name,Department,City,Experience_Years,Salary,Performance_Score
+101,Aarav Sharma,Engineering,Bangalore,5,85000,4.2
+102,Priya Patel,Marketing,Mumbai,3,55000,3.8
+103,Rohan Verma,Sales,Delhi,6,62000,4.0
+104,Sneha Rao,Engineering,Bangalore,2,50000,3.5
+105,Vikram Singh,HR,Pune,4,48000,3.9
+106,Neha Gupta,Engineering,,8,110000,4.8
+107,Ananya Iyer,Marketing,Chennai,5,58000,3.7
+108,Karan Malhotra,Sales,Delhi,1,38000,
+109,Divya Nair,HR,Pune,7,65000,4.1
+110,Amit Joshi,Engineering,Hyderabad,,92000,4.3
+111,Pooja Hegde,Marketing,Bangalore,4,53000,3.9
+112,Rahul Das,Sales,Kolkata,5,60000,4.1
+112,Rahul Das,Sales,Kolkata,5,60000,4.1

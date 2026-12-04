@@ -1,0 +1,21 @@
+Category,Metric,Value,Notes
+Overall,Total Sales Revenue (GBP),10642110.80,Sum of Quantity * UnitPrice across valid sales
+Overall,Valid Orders (Unique Invoices),19960,Unique positive InvoiceNo count
+Overall,Valid Transaction Lines,524878,Final cleaned sales rows
+Overall,Total Units Sold,5572420,Sum of Quantity
+Overall,Unique Products (StockCode),3922,Distinct product codes sold
+Overall,Unique Products (Description),4015,Distinct stripped product descriptions
+Overall,Unique Countries,38,Distinct customer countries
+Overall,Identifiable Unique Customers,4338,Excludes missing CustomerID rows
+Overall,Mean Line Revenue (GBP),20.28,Average revenue per line item
+Overall,Median Line Revenue (GBP),9.92,50th percentile revenue per line item
+Overall,Standard Deviation Line Revenue (GBP),271.69,Sample std dev across line items
+Overall,Average Order Value (GBP),533.17,Total Revenue / Valid Orders
+Products,Highest Revenue Line Item,DOTCOM POSTAGE (206248.77),Catalog postage service line item
+Products,Highest Revenue Physical Product,REGENCY CAKESTAND 3 TIER (174156.54),Top physical gift/retail item
+Products,Highest Quantity Product,"PAPER CRAFT , LITTLE BIRDIE (80995)",Most units sold
+Geography,Top Revenue Country,United Kingdom (9001744.09),84.59% of total revenue
+Geography,Second Revenue Country,Netherlands (285446.34),2.68% of total revenue
+Time,Highest Revenue Month,2011-11 (1503866.78),November 2011
+Time,Lowest Revenue Month,2011-02 (522545.56),February 2011
+Customers,Top Revenue Customer,Customer 14646 (280206.02),Highest spending identifiable customer

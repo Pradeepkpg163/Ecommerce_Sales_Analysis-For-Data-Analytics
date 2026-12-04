@@ -1,0 +1,19 @@
+Cleaning_Metric,Count,Notes
+Original Raw Row Count,541909,Total rows loaded from Online_Retail.xlsx
+Original Column Count,8,8 columns in raw dataset
+Exact Duplicate Rows Removed,5268,Removed using drop_duplicates()
+Rows After Deduplication,536641,Remaining unique raw rows
+Missing Values - InvoiceNo (Raw),0,No missing invoice numbers
+Missing Values - StockCode (Raw),0,No missing stock codes
+Missing Values - Description (Raw),1454,"All 1,454 rows had UnitPrice == 0"
+Missing Values - Quantity (Raw),0,No missing quantities
+Missing Values - InvoiceDate (Raw),0,No missing invoice dates
+Missing Values - UnitPrice (Raw),0,No missing unit prices
+Missing Values - CustomerID (Raw),135080,Not invented; retained where valid sale
+Missing Values - Country (Raw),0,No missing countries
+Cancelled Invoice Rows (Raw / Dedup),9288,"9,251 after dedup; InvoiceNo starts with 'C'"
+Invalid Quantity <= 0 Rows (Raw / Dedup),10624,"10,587 after dedup; 0 rows with Quantity == 0"
+Invalid UnitPrice <= 0 Rows (Raw / Dedup),2517,"2,512 after dedup; includes 2 bad-debt rows < 0"
+Final Valid Positive Sales Rows,524878,"Non-cancelled, Quantity > 0, UnitPrice > 0"
+Valid Sales with Missing CustomerID (Retained),132186,Retained for overall revenue; excluded only in customer analysis
+Valid Sales with Identifiable CustomerID,392692,Used for customer-level revenue analysis
